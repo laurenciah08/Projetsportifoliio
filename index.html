@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+    <title>Laurenciah · portfolio </title>
+    <link rel="stylesheet" href="assets/css/style.css">
+
+</head>
+<body>
+    <!-- VIDÉO DE FOND (mp4) -->
+    <video class="video-bg" autoplay muted loop playsinline>
+        <source src="assets/video/Plexus Live Wallpaper (Walloop)(MP4)_1.mp4" type="video/mp4">
+        <!-- fallback silencieux si la vidéo ne charge pas -->
+    </video>
+    <div class="overlay"></div>
+
+    <!-- NAVIGATION -->
+    <nav class="navbar">
+        <div class="nom">
+            <h2>V.Laurenciah</h2>
+        </div>
+        <div class="menu">
+            <a href="#">Accueil</a>
+            <a href="#certificats">Certificats</a>
+            <a href="#experience">Expérience</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <!-- SECTION HERO + PHOTO LED -->
+    <section class="hero">
+        <div class="hero-image">
+            <img src="assets/image/file_000000007ab071f5bcfa78f6525ebf5f.png " alt="Laurenciah" onerror="this.src='https://i.pravatar.cc/260?u=laurenciah'">
+        </div>
+        <div class="apropos">
+            <h2>À PROPOS DE MOI</h2>
+            <p>Étudiante à l'EMIT – Université de Fianarantsoa, parcours DA2I (Développement d'Applications Internet/Intranet).
+                 Passionnée par le design web & les expériences numériques immersives. Je crée des interfaces élégantes et fonctionnelles.</p>
+        </div>
+    </section>
+
+    <!-- LANGUES AVEC DRAPEAUX (100% malagasy, 60% français, 50% anglais) -->
+    <div class="lang-section">
+        <div class="lang-card">
+            <span class="flag">🇲🇬</span>
+            <div class="lang-info">
+                <span class="lang-name">Malagasy</span>
+                <div class="level-bar"><div class="level-fill" style="width:100%"></div></div>
+            </div>
+        </div>
+        <div class="lang-card">
+            <span class="flag">🇫🇷</span>
+            <div class="lang-info">
+                <span class="lang-name">Français</span>
+                <div class="level-bar"><div class="level-fill" style="width:60%"></div></div>
+            </div>
+        </div>
+        <div class="lang-card">
+            <span class="flag">🇬🇧</span>
+            <div class="lang-info">
+                <span class="lang-name">Anglais</span>
+                <div class="level-bar"><div class="level-fill" style="width:50%"></div></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- CARTES DÉTAILS -->
+    <section class="detailles" id="certificats">
+        <!-- PROFIL -->
+        <div class="carte">
+            <div class="titre-carte"><h2>PROFIL</h2></div>
+            <hr>
+            <div class="profile">
+                <p><strong>NOM :</strong> <span>VONIHENINTSOA</span></p>
+                <p><strong>PRÉNOM :</strong> <span>Laurenciah</span></p>
+                <p><strong>EMAIL :</strong> <span>laurenciah@example.com</span></p>
+                <p><strong>ADRESSE :</strong> <span>Andrainjato, Fianarantsoa</span></p>
+                <p><strong>TÉL :</strong> <span>+261 33 97 154 53</span></p>
+            </div>
+        </div>
+
+        <!-- CERTIFICATS -->
+        <div class="carte" >
+            <div class="titre-carte"><h2>CERTIFICATS</h2></div>
+            <hr>
+            <div class="profile">
+                <p><strong>2026 :</strong> <span>Certification Développeur Web</span></p>
+                <p><strong>2026 :</strong> <span>HTML5 / CSS3 avancé</span></p>
+            </div>
+        </div>
+
+        <!-- EXPÉRIENCE -->
+        <div class="carte" id="experience">
+            <div class="titre-carte"><h2>EXPÉRIENCE</h2></div>
+            <hr>
+            <div class="profile">
+                <p><strong>2026 - ...</strong> <span>Étudiant EMIT – DA2I</span></p>
+                <p><strong>2026 :</strong> <span>Portfolio moderne (HTML/CSS)</span></p>
+            </div>
+        </div>
+
+        <!-- CONTACT + SKILLS -->
+        <div class="carte" id="contact">
+            <div class="titre-carte"><h2>CONTACT</h2></div>
+            <hr>
+            <div class="profile">
+                <p><strong>EMAIL:</strong> <span>l.vonihenitsoa@emit.mg</span></p>
+                <p><strong>TEL:</strong> <span>+261 33 97 154 53</span></p>
+            </div>
+            <div class="skills">
+                <span class="skill-tag">HTML5</span>
+                <span class="skill-tag">CSS3</span>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p> Laurenciah — EMIT DA2I · </p>
+    </footer>
+
+    <!-- petite correction : si l'image locale ne charge pas, utiliser un placeholder stylé -->
+    <script>
+        (function() {
+            // fallback silencieux pour l'image
+            const img = document.querySelector('.hero-image img');
+            img.onerror = function() {
+                this.src = 'https://i.pravatar.cc/260?u=laurenciah';
+                this.alt = 'Laura avatar';
+            };
+        })();
+    </script>
+</body>
+</html>
